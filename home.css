@@ -1,0 +1,143 @@
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:Arial, Helvetica, sans-serif;
+    }
+
+    html{
+      scroll-behavior:smooth;
+    }
+
+    body{
+      background:#f4f9ff;
+    }
+
+    /* Navbar */
+
+    .navbar{
+      background:#0d6efd;
+      padding:15px 0;
+    }
+
+    .navbar-brand{
+      font-size:28px;
+      font-weight:bold;
+      color:#fff !important;
+    }
+
+    .nav-link{
+      color:#fff !important;
+      margin-left:12px;
+      transition:0.3s;
+      font-weight:500;
+    }
+
+    .nav-link:hover{
+      color:#cfe2ff !important;
+    }
+
+    /* Hero */
+
+    .hero{
+      height:100vh;
+      background:
+      linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+      url(assert/img/logo.avif);
+      background-size:cover;
+      background-position:center;
+      display:flex;
+      align-items:center;
+      color:white;
+      text-align:center;
+    }
+
+    .hero h1{
+      font-size:60px;
+      font-weight:bold;
+    }
+
+    .hero p{
+      font-size:20px;
+      margin:20px 0;
+    }
+
+    /* Common Section */
+
+    section{
+      padding:80px 0;
+    }
+
+    .title{
+      text-align:center;
+      margin-bottom:50px;
+    }
+
+    .title h2{
+      color:#0d6efd;
+      font-weight:bold;
+    }
+
+    /* Cards */
+
+    .custom-card{
+      background:white;
+      border-radius:15px;
+      padding:30px;
+      text-align:center;
+      transition:0.4s;
+      box-shadow:0 5px 15px rgba(0,0,0,0.1);
+      height:100%;
+    }
+
+    .custom-card:hover{
+      transform:translateY(-10px);
+    }
+
+    .custom-card i{
+      font-size:50px;
+      color:#0d6efd;
+      margin-bottom:20px;
+    }
+
+    /* Doctors */
+
+    .doctor-card{
+      overflow:hidden;
+      border-radius:15px;
+      background:white;
+      box-shadow:0 5px 15px rgba(0,0,0,0.1);
+    }
+
+    .doctor-card img{
+      width:100%;
+      height:300px;
+      object-fit:cover;
+    }
+
+    .doctor-content{
+      padding:20px;
+      text-align:center;
+    }
+
+    /* Contact */
+
+    .contact-box{
+      background:#0d6efd;
+      color:white;
+      padding:40px;
+      border-radius:20px;
+    }
+
+    /* Footer */
+
+    footer{
+      background:#001f3f;
+      color:white;
+      text-align:center;
+      padding:20px 0;
+    }
+    .img-fluid {
+    max-width: 100%;
+    height: 100%;
+}

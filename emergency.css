@@ -1,0 +1,335 @@
+*{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        body{
+            background:rgb(244, 249, 255);
+        }
+
+        /* Navbar */
+       
+      .navbar{
+      background:rgb(220, 53, 69);
+      padding:15px 0;
+    }
+
+    .navbar-brand{
+      font-size:28px;
+      font-weight:bold;
+      color:#fff !important;
+    }
+
+    .nav-link{
+      color:#fff !important;
+      margin-left:12px;
+      transition:0.3s;
+      font-weight:500;
+    }
+
+    .nav-link:hover{
+      color:rgb(207, 226, 255) !important;
+    }
+     /* Hero Section */
+
+        .emergency-banner{
+            height:100vh;
+            background:url('assert/img/gallery6.avif') center/cover no-repeat;
+            position:relative;
+            display:flex;
+            align-items:center;
+            justify-content:center;
+            text-align:center;
+            color:white;
+        }
+
+        .emergency-banner::before{
+            content:'';
+            position:absolute;
+            inset:0;
+            background:rgba(0,0,0,0.7);
+        }
+
+        .banner-content{
+            position:relative;
+            z-index:1;
+            max-width:900px;
+            padding:0 15px;
+        }
+
+        .banner-content h1{
+            font-size:70px;
+            font-weight:800;
+            margin-bottom:20px;
+        }
+
+        .banner-content p{
+            font-size:22px;
+            line-height:1.8;
+        }
+
+        .emergency-btn{
+            margin-top:30px;
+        }
+
+        .emergency-btn .btn{
+            padding:14px 35px;
+            font-weight:600;
+            border-radius:10px;
+        }
+
+        /* Emergency Alert */
+
+        .alert-section{
+            background:rgb(220, 53, 69);
+            color:white;
+            padding:25px 0;
+        }
+
+        .alert-box{
+            text-align:center;
+        }
+
+        .alert-box h2{
+            font-size:25px;
+            font-weight:bold;
+            margin-bottom:10px;
+        }
+
+        .alert-box p{
+            font-size:18px;
+            margin-bottom:0;
+        }
+
+        /* Section Title */
+
+        .section-title{
+            text-align:center;
+            margin-bottom:50px;
+        }
+
+        .section-title h2{
+            color:rgb(220, 53, 69);
+            font-weight:800;
+            margin-bottom:10px;
+        }
+
+        .section-title p{
+            color:#6b7280;
+            max-width:780px;
+            margin:auto;
+            line-height:1.8;
+        }
+
+        /* Emergency Cards */
+
+        .emergency-card{
+            background:white;
+            border-radius:22px;
+            padding:35px;
+            text-align:center;
+            height:100%;
+            box-shadow:0 8px 20px rgba(0,0,0,0.08);
+            transition:0.4s;
+        }
+
+        .emergency-card:hover{
+            transform:translateY(-10px);
+        }
+
+        .emergency-card i{
+            font-size:60px;
+            color:#dc3545;
+            margin-bottom:20px;
+        }
+
+        .emergency-card h4{
+            font-weight:bold;
+            margin-bottom:15px;
+        }
+
+        .emergency-card p{
+            color:#6b7280;
+            line-height:28px;
+        }
+
+        /* Ambulance Section */
+
+        .ambulance-section{
+            background:white;
+        }
+
+        .ambulance-img img{
+            width:100%;
+            border-radius:20px;
+            box-shadow:0 10px 20px rgba(0,0,0,0.08);
+        }
+
+        .ambulance-content h2{
+            color:#dc3545;
+            font-weight:800;
+            margin-bottom:20px;
+        }
+
+        .ambulance-content p{
+            color:#6b7280;
+            line-height:30px;
+            margin-bottom:20px;
+        }
+
+        .ambulance-feature{
+            margin-bottom:15px;
+            display:flex;
+            align-items:center;
+        }
+
+        .ambulance-feature i{
+            color:#dc3545;
+            font-size:22px;
+            margin-right:12px;
+        }
+
+        /* Process Section */
+
+        .process-box{
+            background:white;
+            border-radius:20px;
+            padding:30px;
+            text-align:center;
+            height:100%;
+            box-shadow:0 8px 18px rgba(0,0,0,0.08);
+        }
+
+        .process-number{
+            width:65px;
+            height:65px;
+            border-radius:50%;
+            background:#dc3545;
+            color:white;
+            display:flex;
+            align-items:center;
+            justify-content:center;
+            font-size:28px;
+            font-weight:bold;
+            margin:auto;
+            margin-bottom:20px;
+        }
+
+        .process-box h4{
+            font-weight:bold;
+            margin-bottom:15px;
+        }
+
+        .process-box p{
+            color:#6b7280;
+            line-height:28px;
+        }
+
+        /* Statistics */
+
+        .stats-section{
+            background:#dc3545;
+            color:white;
+            padding:80px 0;
+        }
+
+        .stats-box{
+            text-align:center;
+        }
+
+        .stats-box i{
+            font-size:50px;
+            margin-bottom:15px;
+            display:block;
+        }
+
+        .stats-box h2{
+            font-size:55px;
+            font-weight:bold;
+        }
+
+        .stats-box p{
+            font-size:18px;
+        }
+
+        /* Contact Section */
+
+        .contact-box{
+            background:white;
+            border-radius:20px;
+            padding:35px;
+            text-align:center;
+            height:100%;
+            box-shadow:0 8px 18px rgba(0,0,0,0.08);
+            transition:0.4s;
+        }
+
+        .contact-box:hover{
+            transform:translateY(-8px);
+        }
+
+        .contact-box i{
+            font-size:55px;
+            color:#dc3545;
+            margin-bottom:20px;
+        }
+
+        .contact-box h4{
+            font-weight:bold;
+            margin-bottom:15px;
+        }
+
+        .contact-box p{
+            color:#6b7280;
+            line-height:28px;
+        }
+
+        /* CTA Section */
+
+        .cta-section{
+            background:linear-gradient(135deg,#dc3545,#bb2d3b);
+            color:white;
+            padding:80px 0;
+            text-align:center;
+        }
+
+        .cta-section h2{
+            font-size:50px;
+            font-weight:600;
+            margin-bottom:20px;
+        }
+
+        .cta-section p{
+            font-size:20px;
+            line-height:32px;
+            max-width:850px;
+            margin:auto;
+            margin-bottom:30px;
+        }
+
+        /* Footer */
+
+        footer{
+            background:#001f3f;
+            color:white;
+            text-align:center;
+            padding:25px 0;
+        }
+
+        @media(max-width:768px){
+
+            .banner-content h1{
+                font-size:45px;
+            }
+
+            .banner-content p{
+                font-size:18px;
+            }
+
+            .cta-section h2{
+                font-size:38px;
+            }
+
+        }

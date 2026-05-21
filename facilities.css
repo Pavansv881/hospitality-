@@ -1,0 +1,297 @@
+*{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        body{
+            background:rgb(244, 249, 255);
+        }
+
+        /* Navbar */
+       
+      .navbar{
+      background:rgb(13, 110, 253);
+      padding:15px 0;
+    }
+
+    .navbar-brand{
+      font-size:28px;
+      font-weight:bold;
+      color:#fff !important;
+    }
+
+    .nav-link{
+      color:#fff !important;
+      margin-left:12px;
+      transition:0.3s;
+      font-weight:500;
+    }
+
+    .nav-link:hover{
+      color:rgb(207, 226, 255) !important;
+    }
+    
+     /* Hero Section */
+
+        .facility-banner{
+            height:100vh;
+            background:url('assert/img/gallery2.avif') center/cover no-repeat;
+            position:relative;
+            display:flex;
+            align-items:center;
+            justify-content:center;
+            text-align:center;
+            color:white;
+        }
+
+        .facility-banner::before{
+            content:'';
+            position:absolute;
+            inset:0;
+            background:rgba(0,0,0,0.65);
+        }
+
+        .banner-content{
+            position:relative;
+            z-index:1;
+            max-width:900px;
+            padding:0 15px;
+        }
+
+        .banner-content h1{
+            font-size:65px;
+            font-weight:800;
+            margin-bottom:15px;
+        }
+
+        .banner-content p{
+            font-size:20px;
+            line-height:1.8;
+        }
+
+        /* Section Title */
+
+        .section-title{
+            text-align:center;
+            margin-bottom:50px;
+        }
+
+        .section-title h2{
+            color:#0d6efd;
+            font-weight:800;
+            margin-bottom:10px;
+        }
+
+        .section-title p{
+            color:#6b7280;
+            max-width:800px;
+            margin:auto;
+            line-height:1.8;
+        }
+
+        /* Intro Cards */
+
+        .intro-card{
+            background:white;
+            padding:30px;
+            border-radius:20px;
+            text-align:center;
+            height:100%;
+            box-shadow:0 8px 20px rgba(0,0,0,0.08);
+            transition:0.4s;
+        }
+
+        .intro-card:hover{
+            transform:translateY(-10px);
+        }
+
+        .intro-card i{
+            font-size:55px;
+            color:#0d6efd;
+            margin-bottom:20px;
+        }
+
+        .intro-card h4{
+            font-weight:bold;
+            margin-bottom:15px;
+        }
+
+        .intro-card p{
+            color:#666;
+            line-height:28px;
+        }
+
+        /* Facility Cards */
+
+        .facility-card{
+            background:white;
+            border-radius:22px;
+            overflow:hidden;
+            box-shadow:0 8px 20px rgba(0,0,0,0.08);
+            transition:0.4s;
+            height:100%;
+        }
+
+        .facility-card:hover{
+            transform:translateY(-10px);
+        }
+
+        .facility-img{
+            height:240px;
+            overflow:hidden;
+        }
+
+        .facility-img img{
+            width:100%;
+            height:100%;
+            object-fit:cover;
+            transition:0.5s;
+        }
+
+        .facility-card:hover .facility-img img{
+            transform:scale(1.08);
+        }
+
+        .facility-content{
+            padding:25px;
+        }
+
+        .facility-content h4{
+            font-weight:800;
+            margin-bottom:15px;
+        }
+
+        .facility-content p{
+            color:#6b7280;
+            line-height:28px;
+        }
+
+        .facility-badge{
+            display:inline-block;
+            background:#eaf2ff;
+            color:#0d6efd;
+            padding:6px 14px;
+            border-radius:50px;
+            font-size:14px;
+            font-weight:600;
+            margin-bottom:15px;
+        }
+
+        /* Statistics */
+
+        .stats-section{
+            background:#0d6efd;
+            color:white;
+            padding:80px 0;
+        }
+
+        .stats-box{
+            text-align:center;
+        }
+
+        .stats-box i{
+            font-size:50px;
+            margin-bottom:15px;
+            display:block;
+        }
+
+        .stats-box h2{
+            font-size:55px;
+            font-weight:bold;
+        }
+
+        .stats-box p{
+            font-size:18px;
+        }
+
+        /* Features */
+
+        .feature-box{
+            background:white;
+            border-radius:20px;
+            padding:30px;
+            height:100%;
+            box-shadow:0 8px 18px rgba(0,0,0,0.08);
+            transition:0.4s;
+        }
+
+        .feature-box:hover{
+            transform:translateY(-8px);
+        }
+
+        .feature-box i{
+            font-size:50px;
+            color:#0d6efd;
+            margin-bottom:20px;
+        }
+
+        .feature-box h4{
+            font-weight:bold;
+            margin-bottom:15px;
+        }
+
+        .feature-box p{
+            color:#666;
+            line-height:28px;
+        }
+
+        /* Gallery */
+
+        .gallery-img{
+            overflow:hidden;
+            border-radius:20px;
+            box-shadow:0 8px 18px rgba(0,0,0,0.08);
+        }
+
+        .gallery-img img{
+            width:100%;
+            height:280px;
+            object-fit:cover;
+            transition:0.5s;
+        }
+
+        .gallery-img:hover img{
+            transform:scale(1.08);
+        }
+
+        /* Emergency Section */
+
+        .emergency{
+            background:linear-gradient(135deg,#0d6efd,#0a58ca);
+            color:white;
+            padding:80px 0;
+        }
+
+        .emergency h2{
+            font-size:45px;
+            font-weight:bold;
+            margin-bottom:20px;
+        }
+
+        .emergency p{
+            line-height:30px;
+            color:#eef4ff;
+        }
+
+        /* Footer */
+
+        footer{
+            background:#001f3f;
+            color:white;
+            text-align:center;
+            padding:25px 0;
+        }
+
+        @media(max-width:768px){
+
+            .banner-content h1{
+                font-size:42px;
+            }
+
+            .banner-content p{
+                font-size:17px;
+            }
+
+        }
